@@ -1,6 +1,7 @@
 ### Hi 👋
 
-I'm **Seth Wheeler**, a software engineer and graduate student.
+I'm **Seth Wheeler**, a software engineer working on an M.S. in Artificial Intelligence at
+the University of Colorado Boulder.
 
 I work on platform and integration engineering (Node.js microservices, Kubernetes,
 CI/CD), and lately on a family of small command line tools that ask whether a check
